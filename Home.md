@@ -12,7 +12,7 @@ You can also check the following presentations about the JSON-stat ecosystem:
 
 ### Resources
 
-* [[Installation]]
-* [[API Reference]]
-* [[Examples]]
+* [Installation](https://github.com/jsonstat/toolkit/blob/master/docs/INSTALL.md)
+* [API Reference](https://github.com/jsonstat/toolkit/blob/master/docs/API.md)
+* [Examples](https://github.com/jsonstat/toolkit/blob/master/docs/EXAMPLES.md)
 
